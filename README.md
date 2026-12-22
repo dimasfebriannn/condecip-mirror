@@ -46,6 +46,3 @@ Deploy (Gratis) — Netlify
 Deploy (Gratis) — GitHub Pages (alternatif)
 1. Push ke GitHub.
 2. Settings → Pages → Source: Deploy from branch main / (root).
-Kontak
-- WhatsApp: +62 878-2250-3406
-- Lokasi: Jember, Jawa Timur
