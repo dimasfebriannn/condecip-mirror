@@ -1,0 +1,18 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1100" width="900" height="1100">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.3" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#D94A4A" stop-opacity="0.10"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="1100" fill="#FAF6F6"/>
+  <rect width="900" height="1100" fill="url(#bg)"/>
+  <ellipse cx="450" cy="470" rx="250" ry="250" fill="#FBEAEA" stroke="#D94A4A" stroke-width="10"/>
+  <ellipse cx="450" cy="470" rx="210" ry="210" fill="#F7EEEE" stroke="#E8D6D6" stroke-width="2"/>
+  <ellipse cx="380" cy="400" rx="55" ry="40" fill="#FFFFFF" fill-opacity="0.8"/>
+  <rect x="430" y="720" width="40" height="180" rx="8" fill="#CFC7C7"/>
+  <rect x="360" y="890" width="180" height="18" rx="6" fill="#CFC7C7"/>
+  <text x="450" y="120" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="52" font-weight="700" fill="#2B2B2B">POLOS</text>
+  <text x="450" y="170" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="28" fill="#6B6B6B">Simpele & fleksibel</text>
+  
+</svg>

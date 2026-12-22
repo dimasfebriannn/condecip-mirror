@@ -1,0 +1,15 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFF3F2"/>
+      <stop offset="100%" stop-color="#F6DADA"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#g)"/>
+  <circle cx="860" cy="315" r="170" fill="none" stroke="#D94A4A" stroke-width="10"/>
+  <circle cx="860" cy="315" r="130" fill="#FBEAEA" stroke="#E8CACA" stroke-width="2"/>
+  <circle cx="810" cy="265" r="34" fill="#FFFFFF" fill-opacity="0.85"/>
+  <text x="120" y="290" font-family="Arial, Helvetica, sans-serif" font-size="72" font-weight="700" fill="#2B2B2B">Condecip Mirror</text>
+  <text x="120" y="360" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#D94A4A">Pantulkan Momen Serumu</text>
+  <text x="120" y="420" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#6B6B6B">Sewa convex mirror · Jember</text>
+</svg>
